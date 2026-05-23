@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#3F51B5</color>
+    <color name="brand_secondary">#FF4081</color>
+    <color name="label_color">#2C3E50</color>
+    <color name="input_background">#FDFDFD</color>
+    <color name="button_bg">#1ABC9C</color>
+</resources>
